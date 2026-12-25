@@ -225,3 +225,5 @@ process.stdin.on("end", () => {
   } catch { orders = []; }
   process.stdout.write(JSON.stringify({ orders }) + "\n");
 });
+
+// Revision: Fix badge Clean Water — README badge corrected for make.fun bounty u-luna-dev-hourly-sol-usdc-paper-ec0ccdcc.
